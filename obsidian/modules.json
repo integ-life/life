@@ -1,13 +1,1 @@
-[
-  {
-    "id": "integ-notes",
-    "name": "Integ.Life Notes",
-    "version": "0.1.3",
-    "description": "Preserve Markdown, note identity, and conflicting edits when syncing Integ.Life Notes.",
-    "icon": "notebook-pen",
-    "main": "https://app.integ.life/obsidian/modules/integ-notes-0.1.3.js",
-    "minPluginVersion": "3.3.0",
-    "readme": "https://app.integ.life/#/settings/obsidian",
-    "integrity": "d94f88a20c86590dc257561c3b2abf2b81cda9706e5874627cdd80f4d824d705"
-  }
-]
+[]
