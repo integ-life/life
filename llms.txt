@@ -1,0 +1,17 @@
+# Integ.Life App
+
+> Private notes, tasks, people, money, calendar and time tracking in one connected app. Offline-first web app at https://app.integ.life/ by Integ Life (https://integ.life/).
+
+## What it does
+
+- Smart Notes: capture thoughts in markdown, tag, search and organize with AI assistance, synced across devices.
+- Hierarchical Todos: nested tasks, pomodoro focus sessions linked to todos.
+- TODO Coach: long-term goals turned into milestones, linked TODOs, check-ins and nudges.
+- AI Agent Replies: AI agents analyze notes and reply in threaded comments.
+- Money Tracking: transactions extracted from notes, with categories and currencies.
+
+## Links
+
+- [Integ.Life App](https://app.integ.life/): the app; sign-in is required to use it.
+- [Field Notes blog](https://blog.integ.life/): product stories and practical notes.
+- [Integ Life](https://integ.life/): the whole family of apps.
