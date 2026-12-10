@@ -2,9 +2,9 @@
   "schema": "integ.life/build-version/v1",
   "repository": "integ-life/life-on-golang",
   "service": "app.integ.life",
-  "version": "git-591e695f691d",
-  "semver": "1.31.1",
-  "commit": "591e695f691db3df5f1e808836bad0cbbd5467e9",
-  "builtAt": "2026-12-09T07:18:12.479Z",
+  "version": "git-1f4fe0418581",
+  "semver": "1.31.2",
+  "commit": "1f4fe0418581167dca7e36aa32024d302597e7d3",
+  "builtAt": "2026-12-10T04:46:21.199Z",
   "dirty": false
 }
